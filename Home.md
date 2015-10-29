@@ -3,8 +3,6 @@
 
 Infrared (IR) Detector system for prsg Robot system.
 
-
-
 - Detect obstacles.
 - localize their neighbors.
 
